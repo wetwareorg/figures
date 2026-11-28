@@ -15,7 +15,7 @@ interface:
   errors: env.ERRORS
 settings: [FIGURES_CLOCK, FIGURES_SCENARIO_CLOCK, WARD_SIBLINGS_DIR, MUTATE_WORKERS]
 runtime: {venv: requirements.txt, ward_interpreter: WARD_FIGURES_PYTHON}
-used_by: {repo: wetware-hq/ward, layer: endware}
+used_by: {repo: wetwareorg/ward, layer: endware}
 ---
 
 # Agent contract
